@@ -1301,3 +1301,419 @@ footer {
     .expo-info p { font-size: .72rem; }
     .expo-arrow { width: 36px; height: 36px; }
 }
+
+/* =========================================
+   SEÇÃO SUPER ARTISTAS — DESENHOS DO CASAL
+   ========================================= */
+.drawing-section {
+    padding: 78px 20px;
+    background: linear-gradient(180deg, #fff7fc 0%, #fcecf5 52%, #fff7fc 100%);
+}
+
+.drawing-section .container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.drawing-section .section-title {
+    margin-bottom: 28px;
+}
+
+.drawing-section .section-title h2 {
+    font-size: clamp(2rem, 5vw, 2.6rem);
+}
+
+.drawing-intro {
+    max-width: 760px;
+    margin: 0 auto 34px;
+    padding: 22px 26px;
+    background: rgba(255,255,255,.82);
+    border: 1px solid #f1d5e5;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(125, 65, 100, .07);
+    text-align: center;
+    color: #76566d;
+    line-height: 1.8;
+}
+
+.drawing-intro p + p {
+    margin-top: 10px;
+}
+
+.drawing-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.drawing-card {
+    min-width: 0;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #f0d7e5;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(112, 58, 91, .09);
+}
+
+.drawing-card h3 {
+    margin: 0 0 20px;
+    color: #914d78;
+    text-align: center;
+    font-size: 1.35rem;
+}
+
+.drawing-comparison {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+.drawing-item {
+    min-width: 0;
+    padding: 12px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+    text-align: center;
+    background: #fff8fc;
+    border: 1px solid #f3dfeb;
+    border-radius: 16px;
+}
+
+.drawing-item img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 10px;
+    margin: 0 auto 10px;
+}
+
+.drawing-item span {
+    display: block;
+    margin-top: auto;
+    color: #875273;
+    font-size: .9rem;
+    font-weight: 700;
+}
+
+.drawing-item.original {
+    background: #fffdf5;
+    border-color: #eee4c9;
+}
+
+.drawing-item.original span {
+    color: #927747;
+}
+
+.drawing-footer {
+    max-width: 760px;
+    margin: 30px auto 0;
+    padding: 22px 25px;
+    text-align: center;
+    background: #fff;
+    border: 1px dashed #dca9c7;
+    border-radius: 18px;
+    color: #76566d;
+    line-height: 1.8;
+}
+
+.drawing-footer span {
+    display: block;
+    margin-top: 8px;
+    color: #b45e93;
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    .drawing-section {
+        padding: 58px 14px;
+    }
+
+    .drawing-section .section-title {
+        margin-bottom: 24px;
+    }
+
+    .drawing-intro {
+        padding: 18px 16px;
+        margin-bottom: 24px;
+        font-size: .94rem;
+    }
+
+    .drawing-list {
+        gap: 17px;
+    }
+
+    .drawing-card {
+        padding: 16px 10px;
+        border-radius: 18px;
+    }
+
+    .drawing-card h3 {
+        margin-bottom: 14px;
+        font-size: 1.12rem;
+    }
+
+    .drawing-comparison {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+    }
+
+    .drawing-item {
+        padding: 7px 4px;
+        border-radius: 11px;
+    }
+
+    .drawing-item img {
+        width: 100%;
+        height: 112px;
+        margin-bottom: 7px;
+        border-radius: 7px;
+    }
+
+    .drawing-item span {
+        font-size: .7rem;
+        overflow-wrap: anywhere;
+    }
+
+    .drawing-footer {
+        margin-top: 22px;
+        padding: 18px 15px;
+        font-size: .92rem;
+    }
+}
+
+/* =====================================================
+   SECOES ROMANTICAS — TEMPO, DISTANCIA, PLAYLIST,
+   CONTRATO E MOMENTOS EMOCIONAIS
+   ===================================================== */
+
+/* 99 horas juntinhos em ligação */
+.call-time-section {
+    padding: 76px 20px;
+    background: linear-gradient(145deg, #fff2f8 0%, #fce5f1 48%, #fff8fc 100%);
+}
+.call-time-card {
+    position: relative;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 42px 38px;
+    overflow: hidden;
+    text-align: center;
+    background: rgba(255,255,255,.9);
+    border: 1px solid #f0d2e3;
+    border-radius: 30px;
+    box-shadow: 0 16px 42px rgba(145,77,120,.12);
+}
+.call-time-card::before,
+.call-time-card::after {
+    content: "♡";
+    position: absolute;
+    color: #f0c4dc;
+    font-size: 3rem;
+    opacity: .55;
+}
+.call-time-card::before { top: 12px; left: 20px; transform: rotate(-15deg); }
+.call-time-card::after { right: 20px; bottom: 8px; transform: rotate(15deg); }
+.call-time-label {
+    margin-bottom: 12px;
+    color: #b36a96;
+    font-size: .82rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.call-time-card h2 {
+    color: #82466e;
+    font-size: clamp(1.55rem, 4vw, 2.25rem);
+    line-height: 1.3;
+}
+.call-time-heart { margin: 20px 0 5px; font-size: 2rem; animation: call-heartbeat 1.8s ease-in-out infinite; }
+@keyframes call-heartbeat { 0%,100% { transform: scale(1); } 50% { transform: scale(1.13); } }
+.call-time-number {
+    color: #b85b94;
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+.call-time-note { margin-top: 8px; color: #a17b94; font-size: .78rem; letter-spacing: 1px; }
+.call-time-message {
+    max-width: 570px;
+    margin: 25px auto 18px;
+    color: #76566d;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+.call-time-signature { color: #b45e93; font-weight: 700; letter-spacing: .5px; }
+
+/* Entre você e eu — distância */
+.distance-section {
+    padding: 78px 20px;
+    background: linear-gradient(180deg, #fff9fc 0%, #f9edf6 100%);
+}
+.distance-section .section-title { margin-bottom: 28px; }
+.distance-card {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 34px 36px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #efd9e7;
+    border-radius: 26px;
+    box-shadow: 0 12px 34px rgba(112,58,91,.09);
+}
+.distance-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(18px, 7vw, 65px);
+    margin: 12px auto 25px;
+    color: #b45e93;
+    font-size: clamp(2rem, 6vw, 3.2rem);
+}
+.distance-icons span:nth-child(2) { font-size: 1.7rem; animation: call-heartbeat 1.8s ease-in-out infinite; }
+.distance-card p { color: #76566d; line-height: 1.85; }
+.distance-card .distance-note { margin: 0 0 14px; color: #b45e93; font-size: 1.5rem; font-weight: 800; }
+.distance-card .special-link,
+.playlist-card .special-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: #b85b94;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform .2s ease, background .2s ease;
+}
+.distance-card .special-link:hover,
+.playlist-card .special-link:hover { transform: translateY(-2px); background: #9f4d80; }
+
+/* A nossa playlist */
+.playlist-section {
+    padding: 78px 20px;
+    background: linear-gradient(145deg, #fff4fa 0%, #f8eaf4 50%, #fff9fc 100%);
+}
+.playlist-section .section-title { margin-bottom: 28px; }
+.playlist-card {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 34px;
+    text-align: center;
+    background: rgba(255,255,255,.94);
+    border: 1px solid #efd5e5;
+    border-radius: 28px;
+    box-shadow: 0 14px 36px rgba(112,58,91,.1);
+}
+.playlist-icon {
+    width: 72px;
+    height: 72px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #f9e3f0;
+}
+.playlist-icon::before { content: "♫"; color: #b45e93; font-size: 2.5rem; line-height: 1; }
+.playlist-card h3 { margin-bottom: 12px; color: #914d78; font-size: 1.45rem; }
+.playlist-card p { color: #76566d; line-height: 1.85; }
+.playlist-embed {
+    display: block;
+    width: 100%;
+    max-width: 660px;
+    height: 352px;
+    margin: 26px auto 4px;
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(40,20,35,.12);
+}
+
+/* Documento oficial do nosso amor */
+.contract-section {
+    padding: 78px 20px;
+    background: linear-gradient(180deg, #fff9fc 0%, #f9edf5 100%);
+}
+.contract-section .section-title { margin-bottom: 28px; }
+.contract-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 36px 40px;
+    background: #fff;
+    border: 1px solid #ead5e2;
+    border-radius: 24px;
+    box-shadow: 0 14px 36px rgba(112,58,91,.1);
+    color: #654b5e;
+    line-height: 1.85;
+}
+.contract-card h3 { margin: 4px 0 14px; color: #82466e; text-align: center; font-size: 1.45rem; }
+.contract-stamp {
+    width: fit-content;
+    max-width: 100%;
+    margin: 18px auto 22px;
+    padding: 8px 16px;
+    border: 2px dashed #d99abc;
+    border-radius: 8px;
+    color: #ad5d8d;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-align: center;
+    transform: rotate(-1deg);
+}
+.contract-rules { padding-left: 24px; margin: 18px 0; }
+.contract-rules li { padding: 7px 0 7px 5px; }
+.contract-rules li::marker { color: #b45e93; font-weight: 800; }
+.contract-image { max-width: 560px; margin: 24px auto; }
+.contract-image img { max-height: 480px; object-fit: contain; }
+.contract-image p { color: #9b718d; font-size: .88rem; font-style: italic; text-align: center; }
+
+/* Quando a gente sentiu junto */
+.crying-section {
+    padding: 78px 20px;
+    background: linear-gradient(145deg, #fdf5fa 0%, #f7e9f2 52%, #fff8fc 100%);
+}
+.crying-section .section-title { margin-bottom: 28px; }
+.crying-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 36px 40px;
+    background: rgba(255,255,255,.92);
+    border: 1px solid #efd9e6;
+    border-radius: 26px;
+    box-shadow: 0 13px 34px rgba(112,58,91,.09);
+    color: #76566d;
+    line-height: 1.9;
+}
+.crying-heart { width: 54px; height: 54px; display: grid; place-items: center; margin: 0 auto 20px; border-radius: 50%; background: #fbe8f2; }
+.crying-heart::before { content: "♡"; color: #c16b9e; font-size: 2.4rem; line-height: 1; }
+.crying-moment {
+    margin-top: 24px;
+    padding: 22px 24px;
+    background: #fff7fb;
+    border-left: 4px solid #d99abc;
+    border-radius: 0 16px 16px 0;
+}
+.crying-moment h3 { margin-bottom: 9px; color: #914d78; font-size: 1.2rem; }
+.crying-moment p { color: #76566d; line-height: 1.85; }
+
+@media (max-width: 700px) {
+    .call-time-section, .distance-section, .playlist-section,
+    .contract-section, .crying-section { padding: 56px 14px; }
+    .call-time-card, .distance-card, .playlist-card,
+    .contract-card, .crying-card { padding: 25px 18px; border-radius: 20px; }
+    .call-time-message { font-size: .94rem; }
+    .distance-icons { margin-bottom: 20px; }
+    .playlist-embed { height: 300px; }
+    .contract-card h3 { font-size: 1.2rem; }
+    .contract-stamp { font-size: .68rem; letter-spacing: .5px; }
+    .crying-moment { padding: 18px 16px; }
+}
