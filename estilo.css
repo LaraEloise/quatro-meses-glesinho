@@ -1063,3 +1063,241 @@ footer {
         height: 150px;
     }
 }
+
+
+/* =========================================
+   CARTINHAS PARA O GLEISINHO
+   ========================================= */
+.love-letters-section {
+    padding: 80px 20px;
+    background: linear-gradient(180deg, #fff8fc 0%, #fff0f7 100%);
+}
+.love-letters-intro {
+    max-width: 720px;
+    margin: -18px auto 34px;
+    text-align: center;
+    color: #76566d;
+    line-height: 1.8;
+}
+.love-letters-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+.love-letter {
+    min-width: 0;
+    padding: 28px 22px;
+    text-align: center;
+    background: #fffdfd;
+    border: 1px solid #f1d5e5;
+    border-radius: 20px;
+    box-shadow: 0 10px 28px rgba(112, 57, 94, .09);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.love-letter:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 32px rgba(112, 57, 94, .13);
+}
+.letter-envelope {
+    margin-bottom: 12px;
+    font-size: 2.8rem;
+    line-height: 1.2;
+}
+.love-letter h3 {
+    margin: 8px 0 10px;
+    color: #9b5684;
+    font-size: 1.2rem;
+}
+.love-letter > p {
+    margin-bottom: 18px;
+    color: #806579;
+    line-height: 1.6;
+}
+.love-letter button {
+    border: 0;
+    border-radius: 999px;
+    padding: 11px 19px;
+    background: #bd6a9b;
+    color: white;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background .2s ease, transform .2s ease;
+}
+.love-letter button:hover {
+    background: #a95186;
+    transform: translateY(-2px);
+}
+.letter-message {
+    display: none;
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 14px;
+    background: #fff5fa;
+    color: #60465a;
+    text-align: left;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+.love-letter.open .letter-message {
+    display: block;
+    animation: letter-appear .3s ease;
+}
+.letter-message p {
+    margin-top: 15px;
+    color: #a34f82;
+    font-weight: 700;
+    text-align: right;
+}
+@keyframes letter-appear {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================
+   EXPOECE — CARROSSEL DE FOTOS E VÍDEOS
+   ========================================= */
+.expo-section {
+    padding: 80px 20px;
+    background: linear-gradient(180deg, #fff7fc 0%, #fdf0f8 100%);
+}
+.expo-intro, .expo-footer {
+    max-width: 720px;
+    margin: 0 auto 28px;
+    text-align: center;
+    color: #76566d;
+    line-height: 1.8;
+}
+.expo-intro p + p { margin-top: 12px; }
+.expo-carousel {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid #efd6e5;
+    border-radius: 24px;
+    background: rgba(255,255,255,.94);
+    box-shadow: 0 14px 38px rgba(112,57,94,.1);
+}
+.expo-carousel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    color: #98527f;
+    font-weight: 700;
+}
+.expo-carousel-header span:last-child {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+.expo-stage {
+    position: relative;
+    width: 100%;
+    height: clamp(260px, 52vw, 490px);
+    max-height: 490px;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    border-radius: 17px;
+    background: #f8eaf2;
+    isolation: isolate;
+}
+.expo-media {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.expo-media img,
+.expo-media video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+.expo-info {
+    position: absolute;
+    z-index: 2;
+    top: 14px;
+    left: 14px;
+    max-width: min(70%, 330px);
+    padding: 12px 15px;
+    border-radius: 13px;
+    background: rgba(255,255,255,.88);
+    color: #60465a;
+    box-shadow: 0 4px 15px rgba(60,30,50,.1);
+    pointer-events: none;
+}
+.expo-info span {
+    color: #b45e93;
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+.expo-info h3 { margin: 4px 0; color: #8f4675; font-size: 1rem; }
+.expo-info p { font-size: .82rem; line-height: 1.4; }
+.expo-arrow {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,.9);
+    color: #98527f;
+    font-size: 1.15rem;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(0,0,0,.12);
+}
+.expo-arrow:hover { background: white; }
+.expo-prev { left: 12px; }
+.expo-next { right: 12px; }
+.expo-dots {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 17px 0 12px;
+}
+.expo-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #e8c5da;
+    cursor: pointer;
+}
+.expo-dot.active { width: 23px; border-radius: 99px; background: #b85b94; }
+.expo-caption {
+    padding: 13px 10px 4px;
+    text-align: center;
+    color: #76566d;
+}
+.expo-caption span { color: #b45e93; font-size: .78rem; font-weight: 700; }
+.expo-caption p { margin-top: 5px; line-height: 1.6; }
+.expo-footer { margin: 25px auto 0; }
+
+@media (max-width: 700px) {
+    .love-letters-section, .expo-section { padding: 58px 15px; }
+    .love-letters-grid { grid-template-columns: 1fr; gap: 16px; }
+    .love-letter { padding: 24px 18px; }
+    .expo-carousel { padding: 13px; border-radius: 18px; }
+    .expo-stage { height: min(72vw, 390px); min-height: 230px; }
+    .expo-info { top: 9px; left: 9px; max-width: 68%; padding: 9px 11px; }
+    .expo-info h3 { font-size: .9rem; }
+    .expo-info p { font-size: .72rem; }
+    .expo-arrow { width: 36px; height: 36px; }
+}
