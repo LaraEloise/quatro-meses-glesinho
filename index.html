@@ -2012,6 +2012,113 @@ Eu gosto muito de nós. ❤️
 
 
 
+<!-- ================================
+     NOSSO CANTINHO COMPARTILHADO
+================================ -->
+<section class="shared-world-section" id="nosso-cantinho">
+  <div class="container">
+    <div class="section-title">
+      <span>um mundinho só nosso</span>
+      <h2>O cantinho da Lara &amp; Glesinho 🐰</h2>
+    </div>
+    <p class="shared-world-intro">Entrem com suas próprias contas para cuidar do Pompom e descobrir uma surpresa juntos. O progresso fica compartilhado entre os dois.</p>
+
+    <div class="shared-panel" id="authPanel">
+      <h3>Entrar no nosso cantinho 💗</h3>
+      <p> cada um usa seu próprio e-mail e senha.</p>
+      <form id="signInForm" class="shared-form">
+        <label for="loginEmail">E-mail</label>
+        <input id="loginEmail" type="email" autocomplete="email" required>
+        <label for="loginPassword">Senha</label>
+        <input id="loginPassword" type="password" autocomplete="current-password" required minlength="6">
+        <button type="submit">Entrar ♡</button>
+      </form>
+      <div class="shared-divider">ou criar uma conta</div>
+      <form id="signUpForm" class="shared-form">
+        <label for="signupEmail">Seu e-mail</label>
+        <input id="signupEmail" type="email" autocomplete="email" required>
+        <label for="signupPassword">Crie uma senha (mínimo 6 caracteres)</label>
+        <input id="signupPassword" type="password" autocomplete="new-password" required minlength="6">
+        <button type="submit" class="secondary-action">Criar minha conta</button>
+      </form>
+      <p class="shared-status" id="authMessage" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="shared-panel hidden" id="pairPanel">
+      <h3>Vamos conectar vocês dois 💞</h3>
+      <p>Uma pessoa cria o cantinho e compartilha o código com a outra. O código é usado apenas uma vez para formar a dupla.</p>
+      <button id="createCoupleBtn" type="button">Criar nosso cantinho</button>
+      <div class="invite-result hidden" id="inviteResult">
+        <span>Seu código de convite:</span>
+        <strong id="inviteCode"></strong>
+        <button id="copyInviteBtn" type="button" class="secondary-action">Copiar código</button>
+        <button id="goToAppBtn" type="button">Ir para o Pompom ♡</button>
+        <small>Envie esse código ao Glesinho. Guarde-o até ele entrar.</small>
+      </div>
+      <div class="shared-divider">ou</div>
+      <form id="joinCoupleForm" class="shared-form">
+        <label for="inviteInput">Digite o código que recebeu</label>
+        <input id="inviteInput" type="text" maxlength="8" autocomplete="off" placeholder="Ex.: A7K9P2QX" required>
+        <button type="submit" class="secondary-action">Entrar no cantinho</button>
+      </form>
+      <button id="signOutPairBtn" type="button" class="text-action">Sair da conta</button>
+      <p class="shared-status" id="pairMessage" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="hidden" id="sharedApp">
+      <div class="shared-topline">
+        <span id="welcomeUser">Nosso cantinho 💗</span>
+        <button id="signOutBtn" type="button" class="text-action">Sair</button>
+      </div>
+
+      <article class="pet-card">
+        <div class="pet-heading">
+          <div><span class="pet-kicker">nosso bichinho virtual</span><h3>Pompom</h3><p>Um coelhinho no nosso jardim de flores 🌷</p></div>
+          <span class="pet-level" id="petLevel">Nível 1</span>
+        </div>
+        <div class="pixel-garden" aria-label="Jardim florido com Pompom">
+          <div class="garden-sky">☁️　☁️　🌤️</div>
+          <div class="garden-bunny" id="bunnySprite" aria-hidden="true">🐰</div>
+          <div class="garden-ground">🌷 🌼 🌸 🌿 🌷 🌻 🌼</div>
+        </div>
+        <p class="pet-mood" id="petMood">Pompom está esperando por vocês! ♡</p>
+        <div class="pet-stats">
+          <div><label for="hungerBar">🍓 Fome</label><progress id="hungerBar" max="100" value="100"></progress><span id="hungerValue">100%</span></div>
+          <div><label for="happinessBar">💗 Felicidade</label><progress id="happinessBar" max="100" value="100"></progress><span id="happinessValue">100%</span></div>
+          <div><label for="energyBar">⚡ Energia</label><progress id="energyBar" max="100" value="100"></progress><span id="energyValue">100%</span></div>
+        </div>
+        <div class="pet-actions">
+          <button type="button" data-pet-action="feed">🥕 Alimentar</button>
+          <button type="button" data-pet-action="pet">🤍 Fazer carinho</button>
+          <button type="button" data-pet-action="play">🧸 Brincar</button>
+          <button type="button" data-pet-action="sleep">🌙 Dormir</button>
+        </div>
+        <p class="pet-note">Os níveis diminuem devagar e Pompom nunca desaparece. Quando vocês voltarem, ele continuará esperando no jardim.</p>
+        <div class="pet-log" id="petLog"></div>
+      </article>
+
+      <article class="roulette-card">
+        <span class="pet-kicker">uma ideia para o nosso próximo momento</span>
+        <h3>Roleta dos dois 🎡</h3>
+        <p>Os desafios românticos, engraçados, atividades e surpresas ficam todos misturados.</p>
+        <div class="roulette-wheel" id="rouletteWheel" aria-hidden="true">💗</div>
+        <button id="spinRouletteBtn" type="button">Girar a roleta ♡</button>
+        <div class="roulette-result hidden" id="rouletteResult" aria-live="polite">
+          <span id="rouletteCategory"></span>
+          <h4 id="rouletteChallenge"></h4>
+          <div class="roulette-result-actions">
+            <button type="button" id="acceptChallengeBtn">Vamos fazer! 💗</button>
+            <button type="button" id="completeChallengeBtn" class="secondary-action hidden">Concluímos ♡</button>
+          </div>
+        </div>
+        <p class="roulette-note" id="rouletteNote">A roleta evita repetir desafios até esgotar as opções disponíveis.</p>
+        <div class="roulette-history"><h4>Últimos sorteios</h4><ul id="rouletteHistoryList"><li>Ainda não temos sorteios. Vamos começar?</li></ul></div>
+        <button type="button" id="newRouletteCycleBtn" class="secondary-action hidden">Começar um novo ciclo</button>
+      </article>
+    </div>
+  </div>
+</section>
+
     <!-- =========================
          SURPRESA
     ========================== -->
@@ -2629,5 +2736,6 @@ if (expoPhotos.length > 0) {
 </script>
 
 
+    <script type="module" src="app.js"></script>
 </body>
 </html>
